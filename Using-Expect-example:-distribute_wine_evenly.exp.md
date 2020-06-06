@@ -1,3 +1,4 @@
+```
 #!/usr/bin/env expect
 
 spawn ikabot
@@ -34,3 +35,4 @@ expect ">>"
 send "0\r"
 
 close $spawn_id	
+```
