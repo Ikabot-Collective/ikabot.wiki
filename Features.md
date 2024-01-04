@@ -1,7 +1,5 @@
 # Features
 
-Explore the extensive capabilities of Ikabot through a rich array of features designed to streamline and enhance your Ikariam gaming experience. From city management and resource optimization to strategic warfare and communication, this table provides an insightful overview of the tools at your disposal for mastering the world of Ikariam.
-
 | # | Feature | Description |
 |--|--|--|
 | 0 | Exit | Closes the main menu, returning to the normal console. You can also use `ctrl-c`. When closing _ikabot_, all the actions that you configured will continue running in the background. If you want to see which actions are running, simply run _ikabot_ and log into the account from which you initiated those actions. You will be able to see their PIDs and will be able to kill them using `kill -9 [pid]` on Unix or using Task Manager on Windows |
