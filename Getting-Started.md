@@ -2,29 +2,30 @@
 
 ## Pre-built Windows binary
 
-You can use the pre-built _ikabot_ binary for Windows in the ikabot.zip file for a certain version [here](https://github.com/physics-sp/ikabot/releases)!
+Download the pre-built ikabot binary for Windows from the ikabot.zip file for a specific version [here](https://github.com/physics-sp/ikabot/releases)!
 
 ## Using pip
 
 ```
 python3 -m pip install --user ikabot
 ```
-In Linux, you can access the main menu with `ikabot`, use `python3 -m ikabot` in Windows.
+On Linux, access the main menu with `ikabot`. On Windows, use: `python3 -m ikabot`
 
 # Requirements
 
-In order to install and use _ikabot_, **python3** and **pip** must be installed.  
-Also, in Linux you might have to install **gcc** and **python3-dev**.
+In order to install and use ikabot, ensure that Python3 and pip are installed. Additionally, on Linux, you may need to install `gcc` and `python3-dev`.
 
-## - Python3 on Windows
+## Python3 Installation
 
-To install Python3 on Windows, visit the [official website](https://www.python.org/downloads/windows/), or install it in the Windows App Store.
+-   **Windows:**
 
-## - Python3 on Unix
+    -   To install Python3 on Windows, visit the [official website](https://www.python.org/downloads/windows/), or install it in the Windows App Store.
 
-It is probably installed by default in your system.  
-To check if it is installed by default, just run `python3 --version`.  
-If it is not installed, visit the [official website](https://www.python.org/) 
+-   **Unix:**
+
+    -   It is probably installed by default in your system.  
+        To check if it is installed by default, just run `python3 --version`.  
+    -   If it is not installed, visit the [official website](https://www.python.org/) 
 
 # Notice
 
