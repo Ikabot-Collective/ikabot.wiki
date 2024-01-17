@@ -62,17 +62,42 @@ python3 -m pip install https://github.com/physics-sec/ikabot/archive/refs/heads/
 python3 -m pip uninstall ikabot
 ```
 
-# Using docker
+# Docker Usage
 
-First, build the container
+## Retrieving the Pre-built Image
+
+To quickly use Ikabot with Docker, you can fetch the pre-built image from the GitHub Container Registry by executing the following command:
+
+```
+docker pull ghcr.io/physics-sec/ikabot:latest
+```
+
+## Launching the Container
+
+Once the image is successfully pulled, initiate the Ikabot container with the following command:
+
+```
+docker run -it ghcr.io/physics-sec/ikabot:latest
+```
+
+## Building the Image (Optional)
+
+If you prefer to build the Docker image yourself and stay updated with the latest changes from the repository, follow these optional steps.
+
+1. Build the container with the command:
 ```
 docker build -t <name> .
 ```
-Then, run it using
+Replace <name> with the desired tag for your locally built image.
+
+2. Run the locally built image using:
 ```
 docker run -it <name>
 ```
-In order to keep the processes running, detach from the container using `CTRL-p + CTRL-q`. If you want to open the menu again, just attach to the running container. The menu wont show up again, but you can select the request number, because its still running.
+Feel free to customize the tag name according to your preferences. This option allows you to have more control over the build process and ensures that you are using the most recent changes from the repository.
+
+## Keeping Processes Running
+In order to keep the processes running, detach from the container using `CTRL-p + CTRL-q`. If you want to reopen the menu, simply reattach to the currently running container. Although the menu may not be visible again, you can still select the request number as the processes persist in the background.
 
 
 # Telegram
