@@ -2,7 +2,7 @@
 
 ## Pre-built Windows binary
 
-Download the pre-built ikabot binary for Windows from the ikabot.zip file for a specific version [here](https://github.com/physics-sp/ikabot/releases)!
+Download the pre-built ikabot binary for Windows from the ikabot.zip file for a specific version [here](https://github.com/Ikabot-Collective/ikabot/releases)!
 
 ## Using pip
 
@@ -45,7 +45,7 @@ rm get-pip.py
 
 If you want to have the lastest features, install from sources:
 ```
-git clone https://github.com/physics-sp/ikabot
+git clone https://github.com/Ikabot-Collective/ikabot
 cd ikabot
 python3 -m pip install --user -e .
 ```
@@ -53,7 +53,7 @@ Any change you make to that directory now will be reflected once you run _ikabot
 
 Alternatively, if you simply wish to install _ikabot_ from github without creating a specific directory for it and without installing git, you can do so using the following one-liner:
 ```
-python3 -m pip install https://github.com/physics-sec/ikabot/archive/refs/heads/master.zip
+python3 -m pip install https://github.com/Ikabot-Collective/ikabot/archive/refs/heads/master.zip
 ```
 
 # Uninstall
@@ -69,7 +69,7 @@ python3 -m pip uninstall ikabot
 To quickly use Ikabot with Docker, you can fetch the pre-built image from the GitHub Container Registry by executing the following command:
 
 ```
-docker pull ghcr.io/physics-sec/ikabot:latest
+docker pull ghcr.io/Ikabot-Collective/ikabot:latest
 ```
 
 ## Launching the Container
@@ -77,7 +77,7 @@ docker pull ghcr.io/physics-sec/ikabot:latest
 Once the image is successfully pulled, initiate the Ikabot container with the following command:
 
 ```
-docker run -it ghcr.io/physics-sec/ikabot:latest
+docker run -it ghcr.io/Ikabot-Collective/ikabot:latest
 ```
 
 ## Building the Image (Optional)
