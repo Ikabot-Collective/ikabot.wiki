@@ -43,7 +43,7 @@ rm get-pip.py
 
 # Build from sources
 
-If you want to have the lastest features, install from sources:
+If you want to have the latest features, install from sources:
 ```
 git clone https://github.com/Ikabot-Collective/ikabot
 cd ikabot
