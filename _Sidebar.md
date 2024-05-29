@@ -1,4 +1,5 @@
 - [Home](https://github.com/physics-sec/ikabot/wiki)
 - [Getting Started](https://github.com/physics-sec/ikabot/wiki/Getting-Started)
+- [FAQ](https://github.com/physics-sec/ikabot/wiki/FAQ)
 - [Features](https://github.com/physics-sec/ikabot/wiki/Features)
 - [Contributing](https://github.com/physics-sec/ikabot/wiki/Contributing)
