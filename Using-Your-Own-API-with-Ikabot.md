@@ -19,5 +19,5 @@ Ensure that your API is accessible by your instance of Ikabot so that all functi
 **Note:** If you are using Docker to run Ikabot, you can pass the environment variable as an argument when starting the container. For example:
 
 ```bash
-docker run -e CUSTOM_API_ADDRESS=http://127.0.0.1:5000 ikabot
+docker run -it -e CUSTOM_API_ADDRESS=http://127.0.0.1:5000 ikabot
 ```
