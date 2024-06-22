@@ -15,3 +15,9 @@ To use your own instance of the API with Ikabot, follow these steps:
 3. Once the change is made, Ikabot will use the specified API address for its API calls.
 
 Ensure that your API is accessible by your instance of Ikabot so that all functionalities work correctly.
+
+**Note:** If you are using Docker to run Ikabot, you can pass the environment variable as an argument when starting the container. For example:
+
+```bash
+docker run -e CUSTOM_API_ADDRESS=http://127.0.0.1:5000 ikabot
+```
