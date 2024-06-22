@@ -3,3 +3,4 @@
 - [FAQ](https://github.com/physics-sec/ikabot/wiki/FAQ)
 - [Features](https://github.com/physics-sec/ikabot/wiki/Features)
 - [Contributing](https://github.com/physics-sec/ikabot/wiki/Contributing)
+- [Using your own API with Ikabot](https://github.com/Ikabot-Collective/ikabot/wiki/Using-Your-Own-API-with-Ikabot)
