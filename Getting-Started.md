@@ -69,7 +69,7 @@ python3 -m pip uninstall ikabot
 To quickly use Ikabot with Docker, you can fetch the pre-built image from the GitHub Container Registry by executing the following command:
 
 ```
-docker pull ghcr.io/Ikabot-Collective/ikabot:latest
+docker pull ghcr.io/ikabot-collective/ikabot:latest
 ```
 
 ## Launching the Container
@@ -77,7 +77,7 @@ docker pull ghcr.io/Ikabot-Collective/ikabot:latest
 Once the image is successfully pulled, initiate the Ikabot container with the following command:
 
 ```
-docker run -it ghcr.io/Ikabot-Collective/ikabot:latest
+docker run -it ghcr.io/ikabot-collective/ikabot:latest
 ```
 
 ## Building the Image (Optional)
