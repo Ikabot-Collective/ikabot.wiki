@@ -1,10 +1,12 @@
 # Install
 
-## Pre-built Windows binary
+You have several options for installing Ikabot
+
+## Option 1: Pre-built Windows binary
 
 Download the pre-built ikabot binary for Windows from the ikabot.zip file for a specific version [here](https://github.com/Ikabot-Collective/ikabot/releases)!
 
-## Using pip
+## Option 2: Using pip
 
 ```
 python3 -m pip install --user ikabot
