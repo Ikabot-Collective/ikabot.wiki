@@ -2,7 +2,7 @@
 
 You have several options for installing Ikabot
 
-## Option 1: Pre-built Windows binary
+## Option 1: Windows binary
 
 Download the pre-built ikabot binary for Windows from the ikabot.zip file for a specific version [here](https://github.com/Ikabot-Collective/ikabot/releases)!
 
