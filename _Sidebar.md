@@ -1,7 +1,7 @@
 - [Home](https://github.com/physics-sec/ikabot/wiki)
 - [Getting Started](https://github.com/physics-sec/ikabot/wiki/Getting-Started)
-- [Blackbox Token](https://github.com/Ikabot-Collective/ikabot/wiki/Blackbox-Token)
 - [FAQ](https://github.com/physics-sec/ikabot/wiki/FAQ)
 - [Features](https://github.com/physics-sec/ikabot/wiki/Features)
+- [Blackbox Token](https://github.com/Ikabot-Collective/ikabot/wiki/Blackbox-Token)
 - [Contributing](https://github.com/physics-sec/ikabot/wiki/Contributing)
 - [Using your own API with Ikabot](https://github.com/Ikabot-Collective/ikabot/wiki/Using-Your-Own-API-with-Ikabot)
