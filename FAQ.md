@@ -1,22 +1,39 @@
-### FAQ
+# FAQ
 
-### Why doesn't my password show while I type it?
+## Why doesn't my password show while I type it?
 
-For security reasons, passwords are not displayed as you type them. Just enter your password and hit enter. If your password isn't working, ensure it contains only ASCII characters.
+For security reasons, passwords are not displayed as you type them. Just enter your password and hit enter.
 
-### Why am I getting an error while logging in?
+If your password is not working, make sure it contains only ASCII characters.
+
+## Why am I getting an error while logging in?
 
 There are several reasons why you might be unable to log into your account:
 
-- **Wrong email/password combination:** Double-check that you're using the correct credentials.
-- **Unable to fetch the blackbox token from the server:** Ensure your machine has network access to `afraid.org` and `ngrok.io`.
+**Wrong email/password combination:** Double-check that you are using the correct credentials.
 
-### What is an "Invalid blackbox token"?
+**Two-factor authentication or captcha:** Gameforge may require an additional challenge before allowing the login.
 
-- **Lobby account:** This occurs when your lobby account gets locked to a specific browser. Try logging in with a different browser. If you still can't log in, your account may be temporarily locked for 6 to 12 hours. After this period, you can try again. If the issue persists, seek help on Discord or on GitHub.
-- **World account:** Similar to the lobby account issue, except Ikabot has already logged into the lobby but is failing to log you into a specific world account. Wait 6-12 hours and try again. If this issue continues, you might be logging Ikabot out frequently, causing it to repeatedly try logging back in and triggering the lock. To avoid this, synchronize Ikabot and your browser's cookies. 
+**Rejected blackbox token:** Ikabot needs a valid Gameforge blackbox token during lobby login. If the generated token does not match the browser context used by the login request, Gameforge may reject it with HTTP `409`.
 
-#### **Will I be banned for using Ikabot?**  
-The risk of being banned is low if you use Ikabot responsibly. However, bans have been reported by users who abused the **Auto-Pirate** feature to generate more than **20k points per day** or repeatedly spammed the **2:30 pirate mission**.  
+If your credentials work in the browser but Ikabot still fails, check the [Blackbox Token](https://github.com/Ikabot-Collective/ikabot/wiki/Blackbox-Token) wiki page. You can try configuring regional settings, using the manual payload helper, or using the `gf-token-production` cookie fallback.
 
-To reduce your risk, we recommend using the **7:30 pirate mission** instead. This is less likely to raise flags in the system.  
+## What is an "Invalid blackbox token"?
+
+A blackbox token is generated from browser-like signals such as user-agent, locale, timezone, device/browser properties, and current browser state.
+
+This error usually means Gameforge rejected the token Ikabot tried to use. It can happen if the generated token does not match the login request context, or if Gameforge temporarily locks the login flow after repeated failures.
+
+Recommended fallbacks:
+
+1. Generate a manual blackbox payload from the helper page.
+2. Configure regional settings if your browser/account environment is not using Ikabot's defaults.
+3. Use the `gf-token-production` cookie fallback.
+
+The `gf-token-production` cookie fallback is the most reliable option because it reuses a valid Gameforge lobby session created by your browser.
+
+## Will I be banned for using Ikabot?
+
+The risk of being banned is low if you use Ikabot responsibly. However, bans have been reported by users who abused the **Auto-Pirate** feature to generate more than **20k points per day** or repeatedly spammed the **2:30 pirate mission**.
+
+To reduce your risk, we recommend using the **7:30 pirate mission** instead. This is less likely to raise flags in the system.
