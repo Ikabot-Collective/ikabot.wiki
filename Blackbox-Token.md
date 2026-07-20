@@ -1,18 +1,20 @@
 # Blackbox Token
 
-Ikabot uses a Gameforge blackbox token during lobby login. This token is generated from a browser-like context and may be rejected if the request that uses it does not match the context that generated it.
+Ikabot uses a Gameforge blackbox token during login. This token is generated from a browser-like context and may be rejected if the request that uses it does not match the context that generated it.
 
 ## Automatic API Token
 
 By default, Ikabot asks the IkabotAPI to generate a fresh blackbox token.
 
-The client sends:
+With an up-to-date IkabotAPI, the client sends:
 
 - `user_agent`
 - `locale`
 - `timezone_id`
 
 These values should stay consistent with the Gameforge login request.
+
+Older or self-hosted APIs may ignore these extra parameters. Ikabot keeps compatibility by retrying with only `user_agent` if the API rejects the extended request.
 
 ## Regional Settings
 
@@ -74,6 +76,15 @@ The payload looks like this:
 ```
 
 The page does not ask for your Gameforge password. It only runs Gameforge's blackbox script in your current browser and copies the generated context.
+
+Ikabot may request a blackbox more than once during login:
+
+1. one token for the Gameforge lobby login
+2. another token later for the Ikariam world login
+
+If the manual payload prompt appears during the lobby fallback flow, pressing `Enter` without pasting anything skips the manual payload step and continues to the `gf-token-production` cookie fallback.
+
+A raw blackbox token is still accepted, but the full JSON payload is recommended because it also includes the browser context used to generate the token.
 
 ## Priority Rules
 
