@@ -1,6 +1,6 @@
 # Features
 
-Ikabot provides automation tools for account maintenance, city management, resource logistics, alerts, military actions, piracy, world tools, and utility tasks.
+Ikabot provides educational examples for account maintenance, city management, resource logistics, alerts, military actions, piracy, world tools, and utility tasks.
 
 ## Account & Session
 
@@ -8,7 +8,7 @@ Ikabot provides automation tools for account maintenance, city management, resou
 |---|---|
 | Daily login | Logs into the account regularly and collects daily bonuses when available, including ambrosia fountain rewards. |
 | Vacation mode | Enables vacation mode and closes Ikabot. |
-| Ikabot Web Server | Starts a local web interface so you can use Ikariam through Ikabot's active session. |
+| Ikabot Web Server | Starts a local web interface so you can play the game through Ikabot's active session. |
 | Import / export cookie | Lets you reuse Ikabot cookies in your browser or another Ikabot instance. |
 | Kill tasks | Stops currently running Ikabot tasks. |
 | Logs | Shows Ikabot logs and can upload them for troubleshooting. |
