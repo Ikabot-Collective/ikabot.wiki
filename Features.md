@@ -10,7 +10,7 @@ Ikabot provides educational examples for account maintenance, city management, r
 | Vacation mode | Enables vacation mode and closes Ikabot. |
 | Ikabot Web Server | Starts a local web interface so you can play the game through Ikabot's active session. |
 | Import / export cookie | Lets you reuse Ikabot cookies in your browser or another Ikabot instance. |
-| Kill tasks | Stops currently running Ikabot tasks. |
+| Manage running tasks | Lists the running Ikabot tasks, stops them, and shows or saves their config to start them again from the [command line](Command-Line-Tasks). |
 | Logs | Shows Ikabot logs and can upload them for troubleshooting. |
 | Update Ikabot | Shows how to update Ikabot. |
 | Exit | Closes the main menu while configured background tasks continue running. |
@@ -35,6 +35,7 @@ Ikabot provides educational examples for account maintenance, city management, r
 |---|---|
 | Set production workers | Adjusts wood and/or luxury resource workers across selected cities. |
 | Set academy workers | Adjusts academy workers across selected cities. |
+| Set temple workers | Adjusts temple priests across selected cities. |
 | Tavern manager | Adjusts tavern wine consumption to manage city satisfaction. |
 | Reorganize city buildings | Reorders city buildings to match a selected template city layout. |
 
@@ -54,6 +55,7 @@ Ikabot provides educational examples for account maintenance, city management, r
 | Train army | Trains troops or fleets, including large queues and multi-step training plans. |
 | Send troops / ships | Moves troops or ships between cities or gathers them in one place. |
 | Upgrade army | Starts workshop upgrades for troops or ships when available. |
+| Train spies | Trains spies in the safehouses once or every few hours, up to a number per city, keeping the gold and crystal you choose. |
 | Attack barbarians | Runs a single barbarian attack flow. |
 | Auto grind barbarians | Automates repeated barbarian attacks and can collect the resulting resources. |
 | Activate miracle | Activates available miracles repeatedly when configured. |
